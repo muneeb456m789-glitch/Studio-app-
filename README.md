@@ -1,0 +1,2 @@
+# Studio-app-
+{   "name": "all-in-one-studio",   "version": "1.0.0",   "private": true,   "scripts": {     "dev": "next dev",     "build": "next build",     "start": "next start"   },   "dependencies": {     "next": "14.2.5",     "react": "^18",     "react-dom": "^18"   } }
